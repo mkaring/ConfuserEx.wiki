@@ -1,0 +1,12 @@
+[[Protections]]
+---
+1.  [[Anti Debug Protection]]
+2.  [[Anti Dump Protection]]
+3.  [[Anti IL Dasm Protection]]
+4.  [[Anti Tamper Protection]]
+5.  [[Constants Protection]]
+6.  [[Control Flow Protection]]
+7.  [[Invalid Metadata Protection]]
+8.  [[Name Protection]]
+9.  [[Reference Proxy Protection]]
+10. [[Resources Protection]]
