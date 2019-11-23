@@ -1,8 +1,8 @@
 __ID__:     _`resources`_  
 __Preset__: Normal  
 __Availability__:
-![ConfuserEx](/_Images/ConfuserEx_16.png)
-![ConfuserEx 2](/_Images/ConfuserEx2_16.png)
+![ConfuserEx](_Images/ConfuserEx_16.png)
+![ConfuserEx 2](_Images/ConfuserEx2_16.png)
 
 This protection encodes and compresses the embedded resources.
 

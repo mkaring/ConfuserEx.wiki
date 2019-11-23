@@ -1,8 +1,8 @@
 __ID__:     _`rename`_  
 __Preset__: Minimum  
 __Availability__:
-![ConfuserEx](/_Images/ConfuserEx_16.png)
-![ConfuserEx 2](/_Images/ConfuserEx2_16.png)
+![ConfuserEx](_Images/ConfuserEx_16.png)
+![ConfuserEx 2](_Images/ConfuserEx2_16.png)
 
 This protection obfuscate the symbols' name so the decompiled source code can 
 neither be compiled nor read.

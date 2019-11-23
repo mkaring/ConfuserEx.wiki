@@ -1,8 +1,8 @@
 __ID__:     _`invalid metadata`_  
 __Preset__: Maximum  
 __Availability__:
-![ConfuserEx](/_Images/ConfuserEx_16.png)
-![ConfuserEx 2](/_Images/ConfuserEx2_16.png)
+![ConfuserEx](_Images/ConfuserEx_16.png)
+![ConfuserEx 2](_Images/ConfuserEx2_16.png)
 
 This protection adds invalid metadata to modules to prevent 
 disassembler/decompiler from opening them.

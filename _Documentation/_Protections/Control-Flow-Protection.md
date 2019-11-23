@@ -1,8 +1,8 @@
 __ID__:     _`ctrl flow`_  
 __Preset__: Normal  
 __Availability__:
-![ConfuserEx](/_Images/ConfuserEx_16.png)
-![ConfuserEx 2](/_Images/ConfuserEx2_16.png)
+![ConfuserEx](_Images/ConfuserEx_16.png)
+![ConfuserEx 2](_Images/ConfuserEx2_16.png)
 
 This protection mangles the code in the methods. While it is possible to
 decompile the mangled code, the result won't make any sense to a human reading

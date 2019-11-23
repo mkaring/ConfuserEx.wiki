@@ -1,8 +1,8 @@
 __ID__:     _`anti tamper`_  
 __Preset__: Maximum  
 __Availability__:
-![ConfuserEx](/_Images/ConfuserEx_16.png)
-![ConfuserEx 2](/_Images/ConfuserEx2_16.png)
+![ConfuserEx](_Images/ConfuserEx_16.png)
+![ConfuserEx 2](_Images/ConfuserEx2_16.png)
 
 This protection ensures the integrity of application.
 

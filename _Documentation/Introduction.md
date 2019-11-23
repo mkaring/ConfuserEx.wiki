@@ -25,12 +25,12 @@ There are two branches of ConfuserEx maintained in this repository:
                 contains bugfixes for the original version and is currently 
                 the one intended for use in production environments.  
                 Features marked with this logo are available in this version:
-                ![ConfuserEx](/_Images/ConfuserEx_16.png)
+                ![ConfuserEx](_Images/ConfuserEx_16.png)
 * __`release/2.0`__: This is the development branch for ConfuserEx 2. If 
                      contains all the bugfixes from the `master` branch and 
                      new features that may not be stable and tested yet.  
                      Features marked with this logo are available in this 
-                     version: ![ConfuserEx 2](/_Images/ConfuserEx2_16.png)
+                     version: ![ConfuserEx 2](_Images/ConfuserEx2_16.png)
 
 That's most of the technical terms you would encounter in this documentation. 
 Now  if you would like to know more about the project settings, please read 

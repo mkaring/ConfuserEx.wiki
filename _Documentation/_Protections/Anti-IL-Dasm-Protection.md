@@ -1,8 +1,8 @@
 __ID__:     _`anti ildasm`_  
 __Preset__: Minimum  
 __Availability__:
-![ConfuserEx](/_Images/ConfuserEx_16.png)
-![ConfuserEx 2](/_Images/ConfuserEx2_16.png)
+![ConfuserEx](_Images/ConfuserEx_16.png)
+![ConfuserEx 2](_Images/ConfuserEx2_16.png)
 
 This protection marks the module with a attribute that discourage ILDasm from 
 disassembling it.

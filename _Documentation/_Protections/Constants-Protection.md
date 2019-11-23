@@ -1,8 +1,8 @@
 __ID__:     _`constants`_  
 __Preset__: Normal  
 __Availability__:
-![ConfuserEx](/_Images/ConfuserEx_16.png)
-![ConfuserEx 2](/_Images/ConfuserEx2_16.png)
+![ConfuserEx](_Images/ConfuserEx_16.png)
+![ConfuserEx 2](_Images/ConfuserEx2_16.png)
 
 This protection encodes and compresses constants (numbers, strings, and 
 initializers) in the code.
@@ -46,7 +46,7 @@ initializers) in the code.
   performance may have a impact.
 
 * __`compressor`__: Only in ConfuserEx 2
-                    ![ConfuserEx 2](/_Images/ConfuserEx2_16.png)  
+                    ![ConfuserEx 2](_Images/ConfuserEx2_16.png)  
                     Select the compression algorithm that is used to compact
                     the data block containing the protected constants.
                     Supported values are:
@@ -62,7 +62,7 @@ initializers) in the code.
   ConfuserEx is always using the LZMA compression.
 
 * __`compress`__: Only in ConfuserEx 2
-                  ![ConfuserEx 2](/_Images/ConfuserEx2_16.png)  
+                  ![ConfuserEx 2](_Images/ConfuserEx2_16.png)  
                   Set if any compression is applied. Supported values are:
   * _`Auto`_:  The datablock is being compressed. In case the compressed data
                block including it's header is smaller than the decompressed
@@ -75,7 +75,7 @@ initializers) in the code.
 
 ## Example
 
-For ConfuserEx ![ConfuserEx](/_Images/ConfuserEx_16.png):
+For ConfuserEx ![ConfuserEx](_Images/ConfuserEx_16.png):
 ```XML
 <protection id="constants">
   <argument name="mode" value="x86" />
@@ -85,7 +85,7 @@ For ConfuserEx ![ConfuserEx](/_Images/ConfuserEx_16.png):
 </protection>
 ```
 
-For ConfuserEx 2 ![ConfuserEx 2](/_Images/ConfuserEx2_16.png):
+For ConfuserEx 2 ![ConfuserEx 2](_Images/ConfuserEx2_16.png):
 ```XML
 <protection id="constants">
   <argument name="mode" value="x86" />

@@ -1,6 +1,6 @@
 __ID__: _`compile regex`_  
 __Availability__:
-![ConfuserEx 2](/_Images/ConfuserEx2_16.png)
+![ConfuserEx 2](_Images/ConfuserEx2_16.png)
 
 This optimization compiles the regular expressions that are used in an assembly
 into static code. The code is generated using the facilities of the .NET

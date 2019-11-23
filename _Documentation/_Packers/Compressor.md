@@ -1,7 +1,7 @@
 __ID__: _`compressor`_  
 __Availability__:
-![ConfuserEx](/_Images/ConfuserEx_16.png)
-![ConfuserEx 2](/_Images/ConfuserEx2_16.png)
+![ConfuserEx](_Images/ConfuserEx_16.png)
+![ConfuserEx 2](_Images/ConfuserEx2_16.png)
 
 This packer reduces the size of output using LZMA compression algorithm. It 
 packs all the dependency assemblies into the main assembly to there is just

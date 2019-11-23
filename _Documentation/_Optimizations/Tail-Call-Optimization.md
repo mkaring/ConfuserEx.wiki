@@ -1,6 +1,6 @@
 __ID__: _`tail call`_  
 __Availability__:
-![ConfuserEx 2](/_Images/ConfuserEx2_16.png)
+![ConfuserEx 2](_Images/ConfuserEx2_16.png)
 
 This optimization is able to optimize methods that call another method as the
 last thing before the return and methods that use tail recursion.
