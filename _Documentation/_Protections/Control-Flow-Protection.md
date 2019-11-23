@@ -1,50 +1,51 @@
-ID: _ctrl flow_  
-Preset: Normal
+__ID__:     _`ctrl flow`_  
+__Preset__: Normal  
+__Availability__:
+![ConfuserEx](/_Images/ConfuserEx_16.png)
+![ConfuserEx 2](/_Images/ConfuserEx2_16.png)
 
-This protection mangles the code in the methods so that decompilers cannot 
-decompile the methods.
+This protection mangles the code in the methods. While it is possible to
+decompile the mangled code, the result won't make any sense to a human reading
+it.
 
-Parameters
-----------
+## Parameters
 
-__type__: 
-This parameter define how ConfuserEx mangles the method code. Supported values 
-are:
+* __`type`__: This parameter define how ConfuserEx mangles the method code.
+              Supported values are:
+  * _`switch`_: ConfuserEx would insert a switch-base state machine to
+                reorder the codes. _(default)_
+  * _`jump`_:   ConfuserEx would inserts jumps in methods to produce
+                traditional spaghetti code.
+                (**Produces unverifiable modules**)
 
-- _switch_: 
-ConfuserEx would insert a switch-base state machine to reorder the codes.
+* __`predicate`__: This parameter define how ConfuserEx store the state
+                   variable if __`type`__ is set to _`switch`_.
+                   Supported values are:
+  * _`normal`_:     ConfuserEx would use the state variable directly.
+                    _(default)_
+  * _`expression`_: ConfuserEx would encode the state variable using
+                    dynamically generated expressions.
+  * _`x86`_:        ConfuserEx would encode the state variable using
+                    dynamically generated native x86 expressions.
+                    (**Produces unverifiable modules**)
 
-- _jump_: 
-ConfuserEx would inserts jumps in methods to produce traditional spaghetti code.
-(**Produces unverifiable modules**)
+* __`intensity`__: This parameter is a integer value from 0 to 100, indicating
+                   how large is each split code block. _Default is 60_.
+* __`depth`__: This parameter define how deep is the generated expression if
+               __`predicate`__ is set to _`expression`_ or _`x86`_.
+               _Default is 4_.
+* __`junk`__: This parameter is a boolean value indicates whether junk codes
+              would be inserted. _Default is `false`_.
+              (**Produces unverifiable modules**)
 
-Default is _switch_.
+## Example
 
-__predicate__: 
-This parameter define how ConfuserEx store the state variable if __type__ is 
-set to _switch_. Supported values are:
-
-- _normal_: 
-ConfuserEx would use the state variable directly.
-
-- _expression_: 
-ConfuserEx would encode the state variable using dynamically generated 
-expressions.
-
-- _x86_: 
-ConfuserEx would encode the state variable using dynamically generated native 
-x86 expressions. (**Produces unverifiable modules**)
-
-Default is _normal_.
-
-__intensity__: 
-This parameter is a integer value from 0 to 100, indicates how large is each 
-split code block. Default is 60.
-
-__depth__: 
-This parameter define how deep is the generated expression if __predicate__ is 
-set to _expression_ or _x86_. Default is 4.
-
-__junk__: 
-This parameter is a boolean value indicates whether junk codes would be 
-inserted. Default is `false`. (**Produces unverifiable modules**)
+```XML
+<protection id="ctrl flow">
+  <argument name="type" value="switch" />
+  <argument name="predicate" value="expression" />
+  <argument name="intensity" value="70" />
+  <argument name="depth" value="6" />
+  <argument name="junk" value="true" />
+</protection>
+```

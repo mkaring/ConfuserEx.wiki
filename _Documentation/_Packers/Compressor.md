@@ -1,34 +1,44 @@
-ID: _compressor_
+__ID__: _`compressor`_  
+__Availability__:
+![ConfuserEx](/_Images/ConfuserEx_16.png)
+![ConfuserEx 2](/_Images/ConfuserEx2_16.png)
 
-This packer reduces the size of output using LZMA compression algorithm. 
+This packer reduces the size of output using LZMA compression algorithm. It 
+packs all the dependency assemblies into the main assembly to there is just
+one file to deploy.
+
+## Parameters
+
+* __`key`__: This parameter define the way ConfuserEx derives the decryption
+             key. Supported values are:
+  * _`normal`_:  ConfuserEx would use static algorithms with random parameters
+                 to derive the decryption key. _(default)_
+  * _`dynamic`_: ConfuserEx would use dynamically generated algorithms to
+                 derive the decryption key.
+* __`compat`__: Indicates whether ConfuserEx should use compatibility mode that
+                works with Mono. Supported values are:
+  * _`true`_:  Use the compability mode to support Mono.
+  * _`false`_: Use the default mode. _(default)_
+
+## Example
+
+```XML
+<packer id="compressor">
+  <argument name="key" value="normal" />
+  <argument name="compat" value="true" />
+</packer>
+```
+
+## Remarks
+
 Only one executable module may be in the project and it would be used as the 
 main entry module.
 
-Parameters
-----------
+Using the packer is known to trigger false positives for the application in
+virus scanners. Be sure to verify if your application of affected by this or
+not.
 
-__key__: 
-This parameter define the way ConfuserEx derives the decryption key. Supported 
-values are:
-
-- _normal_: 
-ConfuserEx would use static algorithms with random parameters to derive the 
-decryption key.
-
-- _dynamic_: 
-ConfuserEx would use dynamically generated algorithms to derive the decryption 
-key.
-
-Default is _normal_.
-
-__compat__: 
-This parameter is a boolean value, indicates whether ConfuserEx should use 
-compatibility mode that works with Mono. 
-Default is `false`.
-
-Example:
-`<packer id="compressor">`
-`<argument name="main" value="<module name>"/>`
-`<argument name="key" value="normal"/>`
-`</packer>`
-
+Very large applications may experience a significant impact on the startup
+performance. The application needs to unpack before it's able to actually
+start. This process may take a moment, depending on the size of the application
+that is packed.

@@ -4,4 +4,4 @@ the output as a whole.
 Packers may have parameters for different behaviors. Currently, ConfuserEx has 
 the following built-in packers:
 
-- [[Compressor]]
+* [[Compressor]]

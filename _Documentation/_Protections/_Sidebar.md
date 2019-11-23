@@ -1,5 +1,5 @@
-[[Protections]]
----
+## [[Protections]]
+
 1.  [[Anti Debug Protection]]
 2.  [[Anti Dump Protection]]
 3.  [[Anti IL Dasm Protection]]
