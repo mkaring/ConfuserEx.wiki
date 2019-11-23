@@ -4,4 +4,5 @@
 2. [[Settings]]
 3. [[Declarative Obfuscation]]
 4. [[Protections]]
-5. [[Packers]]
+5. [[Optimizations]]
+6. [[Packers]]

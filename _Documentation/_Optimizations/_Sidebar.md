@@ -1,4 +1,4 @@
 ## [[Optimizations]]
 
 1.  [[Compile Regex Optimization]]
-1.  [[Tail Call Optimization]]
+2.  [[Tail Call Optimization]]
