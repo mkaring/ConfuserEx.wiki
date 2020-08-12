@@ -29,5 +29,7 @@ has the following built-in protections:
 * [[Control Flow Protection]]
 * [[Invalid Metadata Protection]]
 * [[Name Protection]]
+* [[Protection Hardening]]
 * [[Reference Proxy Protection]]
 * [[Resources Protection]]
+* [[Watermark]]
