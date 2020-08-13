@@ -17,7 +17,7 @@ This protection has no parameters.
 ## Example
 
 ```XML
-<protection id="harden" action="remove" />
+<protection id="watermark" action="remove" />
 ```
 
 ## Remarks
