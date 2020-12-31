@@ -116,7 +116,7 @@ obfuscated differently. In case the serialization is only used for cross-domain
 communication for example, it may be useful to enforce renaming in this case.
 
 ```XML
-<rule pattern="not is-public() and is-type(serializable)">
+<rule pattern="not is-public() and is-type('serializable')">
   <protection id="rename">
     <argument name="forceRen" value="true" />
   </protection>
