@@ -19,6 +19,10 @@ neither be compiled nor read.
   * _`ascii`_:      ConfuserEx would rename symbols to readable ASCII
                     characters.  
                     **Reflection may not work in this mode.**
+  * _`reflection`_: ConfuserEx uses symbols that are safe for reflection to
+                    rename the symbols. This matches mostly the _`acscii`_
+                    mode, with the exception of a few characters that may cause
+                    issues for reflection access.
   * _`letters`_:    ConfuserEx would rename symbols to English letters. 
   * _`decodable`_:  ConfuserEx would rename symbols to decodable string. 
                     The obfuscated name mapping would be saved to output folder
@@ -29,6 +33,7 @@ neither be compiled nor read.
   * _`reversible`_: ConfuserEx would encrypt the symbols.
                     The obfuscated names could be decoded by providing the
                     password used in obfuscation. 
+  * _`retain`_:     ConfuserEx does not alter the names at all.
   * _`debug`_:      ConfuserEx would add an underscore before the symbols. 
                     Not intended for production use.
 
