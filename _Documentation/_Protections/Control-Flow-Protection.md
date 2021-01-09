@@ -26,7 +26,8 @@ it.
   * _`expression`_: ConfuserEx would encode the state variable using
                     dynamically generated expressions.
   * _`x86`_:        ConfuserEx would encode the state variable using
-                    dynamically generated native x86 expressions.
+                    dynamically generated native x86 expressions. This mode
+                    will disable the "AnyCPU" mode of an assembly.  
                     (**Produces unverifiable modules**)
 
 * __`intensity`__: This parameter is a integer value from 0 to 100, indicating

@@ -16,7 +16,8 @@ initializers) in the code.
   * _`dynamic`_: ConfuserEx would use dynamically generated algorithms to
                  encode the constants.
   * _`x86`_:     ConfuserEx would use dynamically generated native x86
-                 expressions to encode the constants.
+                 expressions to encode the constants. This mode will 
+                 disable the "AnyCPU" mode of an assembly.  
                  (**Produces unverifiable modules**)
 
 * __`decoderCount`__: This parameter is an integer value defining how many

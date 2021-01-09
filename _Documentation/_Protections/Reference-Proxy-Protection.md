@@ -15,13 +15,14 @@ This protection encodes and hides references to type/method/fields.
   * _`strong`_: ConfuserEx would add a dynamic method delegate as proxy.
 
 * __`encoding`__: This parameter define the way ConfuserEx encodes the method
-                  references. Supported values are:
+                  references. These encoding modes are only used for the _`strong`_ __`mode`__. Supported values are:
   * _`normal`_:     ConfuserEx would use static algorithms with random
                     parameters to encode the references. _(default)_
   * _`expression`_: ConfuserEx would use dynamically generated expressions to
                     encode the references.
   * _`x86`_:        ConfuserEx would use dynamically generated native x86
-                    expressions to encode the references.  
+                    expressions to encode the references. This mode will 
+                    disable the "AnyCPU" mode of an assembly.  
                     (**Produces unverifiable modules**)
 
 * __`internal`__: This parameter is a boolean value, indicates whether
