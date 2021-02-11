@@ -11,4 +11,5 @@
 9.  [[Protection Hardening]]
 10. [[Reference Proxy Protection]]
 11. [[Resources Protection]]
-12. [[Watermark]]
+12. [[Type Scramble Protection]]
+13. [[Watermark]]

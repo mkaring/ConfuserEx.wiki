@@ -32,4 +32,5 @@ has the following built-in protections:
 * [[Protection Hardening]]
 * [[Reference Proxy Protection]]
 * [[Resources Protection]]
+* [[Type Scramble Protection]]
 * [[Watermark]]

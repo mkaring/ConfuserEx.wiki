@@ -18,7 +18,7 @@ This protection has no parameters.
 
 ## Remarks
 
-This protection produces unverifiable modules.
+**This protection produces unverifiable modules.**
 
 This protection is incompatible with OS other than Windows due to usage of
 WinAPI.
