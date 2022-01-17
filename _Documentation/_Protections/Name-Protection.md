@@ -43,6 +43,12 @@ neither be compiled nor read.
                   Only effective on modules. This parameter is not set by
                   default.
 
+* __`generatePassword`__: This parameter is a boolean value, indicating if
+                          a random __`password`__ should be generated. This
+                          is only done, in case __`password`__ is not supplied.
+                          The password is written into a file called `password`
+                          in the output directory.
+                          
 * __`renameArgs`__: This parameter is a boolean value, indicates whether
                     ConfuserEx should remove the name of methods' parameters.
   * _`true`_:  Rename the parameters of methods. _(default)_
@@ -68,6 +74,20 @@ neither be compiled nor read.
                can improve the obfuscation.
   * _`false`_: Rename the member only in case the analyzer deems to safe to
                rename. _(default)_
+
+* __`preserveGenericParams`__: This parameter is a boolean value, indicating if
+                               the names of generic types and members should
+                               follow the naming pattern of the .NET compiler.
+                               Generic types and members have a backtick (``)
+                               followed by the number of generic parameters in
+                               their name. This name is given during the
+                               compilation. If the code contains a type
+                               `MyType<T>`, the compiled result will contain
+                               the type named `MyType``1`. 
+  * _`true`_:  Keep this naming pattern after renaming. Any new name will still
+               contain the suffix for the generic parameters. _(default)_
+  * _`false`_: The suffix will be discared. This slightly improves the
+               protection, but it may break access by reflection.
 
 * __`renPublic`__: This parameter is a boolean value, indicates whether
                    ConfuserEx should rename the symbols even if the item is
@@ -98,6 +118,20 @@ neither be compiled nor read.
 
   Renaming the XAML files assumes that the UI framework used is [WPF].
   @AvaloniaUI is currently not supported.
+
+* __`shortNames`__: This parameter is a boolean value, indicating whether the
+                    type and member names are handled by the short or by the
+                    full name.
+  * _`true`_:  Limits the capabilities of the renamer, expecially in the
+               _`decodable`_ and the _`sequential`_ __`mode`__. With this
+               option set, every member with matching names in the source
+               assembly, will get the same name in the obfuscated assembly. The
+               advantage is that the `symbol.map` file is substantially smaller.
+  * _`false`_: Every member is handled by the full name, including the type
+               name, the namespace and the signature. This allows to apply new
+               names even to methods that were overloads before inside the same
+               type. This option increases the size of the `symbol.map` file.
+               _(default)_ 
 
 ## Example
 
